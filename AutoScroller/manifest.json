@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Scroller For Basic Web",
+  "version": "1.0",
+  "description": "A straightforward extension that scrolls the page automatically after a set amount of minutes.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
